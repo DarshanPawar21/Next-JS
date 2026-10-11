@@ -1,12 +1,11 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+"use client"
+import "./_compoents/signup.css";
+import Auth_screen from "./screen/auth_screen";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        
-      </main>
+    <div className="bg">
+        <Auth_screen />
     </div>
   );
-}
+};

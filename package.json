@@ -9,13 +9,18 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.13.0",
+    "@splinetool/react-spline": "^4.1.0",
+    "@splinetool/runtime": "^2.0.71",
+    "bootstrap": "^5.3.8",
     "next": "16.3.8",
     "react": "19.2.8",
+    "react_redux": "^1.2.1",
     "react-dom": "19.2.8"
   },
   "devDependencies": {
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.3.8"
+    "eslint-config-next": "^16.3.8"
   }
 }

@@ -1,0 +1,251 @@
+html,
+body{
+
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+section.bg{
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #000;
+}
+.image-grediat{
+    z-index: 0;
+    object-fit: cover;
+    mix-blend-mode: screen;
+}
+.main{
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+    background-color: transparent;
+}
+
+.left-side{
+    position: relative;
+    z-index: 1;
+    /* background: blue; */
+    width: 30%;
+    height: 100vh;
+}
+.right-side{
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    width: 70%;
+    height: 100%;
+}
+.spline-scene{
+    width: 100%;
+    height: 100%;
+}
+.spline-scene canvas{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.name-1{
+    /* background: yellow; */
+    color: white;
+    height: 15vh;
+    transform: translateY(100px);
+    /* transform: translateX(20px); */
+    margin-left: 70px;
+}
+.n1{
+    font-size: 80px;
+    width: 100%;
+    height: 10vh;
+}
+.brand-description{
+    /* background: yellowgreen; */
+    width: 100%;
+}
+.form-layer{
+    position: absolute;
+    z-index: 2;
+    isolation: isolate;
+    overflow: hidden;
+    top: 30%;
+    left: 5%;
+    width: 35%;
+    height: 60vh;
+    padding: 2rem;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    background: #08080b;
+}
+.form-layer::before,
+.form-layer::after{
+    position: absolute;
+    z-index: -1;
+    content: "";
+    pointer-events: none;
+}
+.form-layer::before{
+    inset: -100%;
+    background: conic-gradient(from 0deg, #7f42a7, #fff, #5300a0, #7f42a7);
+    animation: signup-border-spin 3s linear infinite;
+}
+.form-layer::after{
+    inset: 3px;
+    border-radius: 7px;
+    background: #08080b;
+}
+.form-title{
+    /* margin-bottom: rem; */
+    /* color: #212529; */
+    text-align: center;
+}
+/* .layer-blue{
+    position: absolute;
+    z-index: 0;
+    top: -10rem;
+    right: -8rem;
+    width: 36rem;
+    height: 40rem;
+    background: radial-gradient(circle, #fff 0%, rgba(255, 255, 255, 0.85) 10%, transparent 80%);
+    filter: blur(50px);
+    pointer-events: none;
+} */
+.signup-btn{
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    min-height: 48px;
+    padding: 0.75rem 1.25rem;
+    border: 0;
+    border-radius: 8px;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: #08080b;
+    cursor: pointer;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.signup-btn::before,
+.signup-btn::after{
+    position: absolute;
+    content: "";
+    pointer-events: none;
+}
+
+.signup-btn::before{
+    z-index: 0;
+    inset: -150%;
+    background: conic-gradient(from 0deg, #7f42a7, #fff, #5300a0, #7f42a7);
+    animation: signup-border-spin 3s linear infinite;
+}
+
+.signup-btn::after{
+    z-index: 1;
+    inset: 2px;
+    border-radius: 6px;
+    background: #08080b;
+}
+
+.signup-btn span{
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes signup-border-spin{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.signup-btn:hover{
+    box-shadow: 0 0 18px rgba(127, 66, 167, 0.35);
+    transform: translateY(-2px);
+}
+
+.signup-btn:focus-visible{
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce){
+    .signup-btn::before,
+    .form-layer::before,
+    .button .btn::before{
+        animation-duration: 12s;
+    }
+}
+.spline-scene{
+    margin-top: 10%;
+    margin-left: 20%;
+}
+.button{
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    top: 10%;
+    right: 25%;
+}
+.button > div{
+    display: flex;
+}
+.button .btn{
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-width: 200px;
+    min-height: 80px;
+    padding: 0.75rem;
+    border: 0;
+    border-radius: 7%;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: #08080b;
+    cursor: pointer;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.button .btn::before,
+.button .btn::after{
+    position: absolute;
+    content: "";
+    pointer-events: none;
+}
+.button .btn::before{
+    z-index: 0;
+    inset: -150%;
+    background: conic-gradient(from 0deg, #7f42a7, #fff, #5300a0, #7f42a7);
+    animation: signup-border-spin 3s linear infinite;
+}
+.button .btn::after{
+    z-index: 1;
+    inset: 2px;
+    border-radius: 6px;
+    background: #08080b;
+}
+.button .btn span{
+    position: relative;
+    z-index: 2;
+}
+.button .signup{
+    min-width: 200px;
+    min-height: 80px;
+    font-size: 30px;
+}
+.button .btn:hover{
+    box-shadow: 0 0 18px rgba(127, 66, 167, 0.35);
+    transform: translateY(-2px);
+}
+.button .btn:focus-visible{
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
